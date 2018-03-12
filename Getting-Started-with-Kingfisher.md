@@ -1,0 +1,2 @@
+## Versions
+Kingfisher supports only Swift 4 from version 4.0. If you are finding a Kingfisher version compatible with Swift 3.2 and prior, choose Kingfisher 3.13.x instead. See the release page to find the version you need. We will use the latest version in this guide. But the installation process should be the same for all versions except the version number.
