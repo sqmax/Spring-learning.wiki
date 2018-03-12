@@ -1,1 +1,7 @@
-i am learning wiki
+## Getting Started
+* Getting Started with Kingfisher
+  * Install Kingfisher
+  * Cheat Sheet
+* API Reference
+## Migration Guide
+* 3.0 Migration Guide
