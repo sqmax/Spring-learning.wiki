@@ -1,4 +1,4 @@
-## [学习使用WikiGetting Started](http://www.sqmax.top)
+## [学习使用Wiki](http://www.sqmax.top)
 * Getting Started
   * Install Kingfisher
   * Cheat Sheet
